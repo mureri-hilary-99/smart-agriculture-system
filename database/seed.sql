@@ -195,7 +195,7 @@ INSERT INTO model_info
 VALUES
   ('rf-2026-11-v1',
    JSON_ARRAY('N', 'P', 'K', 'temperature', 'humidity', 'ph', 'rainfall'),
-   (SELECT JSON_ARRAYAGG(code) FROM crops WHERE is_active = 1),
+   (SELECT CONCAT('["', COALESCE(GROUP_CONCAT(code ORDER BY code SEPARATOR '","'), ''), '"]') FROM crops WHERE is_active = 1),
    0.9841, '2026-11-20 08:00:00',
    'backend/models/crop_random_forest.joblib', 1)
 ON DUPLICATE KEY UPDATE
