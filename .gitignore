@@ -35,6 +35,9 @@ Thumbs.db
 *.log
 
 commands.txt
+Commands.txt
+
+#Commands for github
 
 # Local tooling / scratch directories
 test-system/
