@@ -34,10 +34,9 @@ Thumbs.db
 .vscode/
 *.log
 
+#Commands for github
 commands.txt
 Commands.txt
-
-#Commands for github
 
 # Local tooling / scratch directories
 test-system/
