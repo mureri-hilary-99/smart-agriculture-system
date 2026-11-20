@@ -1,4 +1,4 @@
-import { api } from "../api.js";
+import { api } from "../js/api.js";
 import {
   alternativesList,
   card,
@@ -12,7 +12,7 @@ import {
   skeletonBlock,
   statusLine,
   textField,
-} from "../components.js";
+} from "../js/components.js";
 
 export function render(params = {}) {
   return `

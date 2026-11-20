@@ -1,4 +1,4 @@
-import { api, currentFarmId } from "../api.js";
+import { api, currentFarmId } from "../js/api.js";
 import {
   card,
   errorState,
@@ -7,7 +7,7 @@ import {
   skeletonBlock,
   statusLine,
   textField,
-} from "../components.js";
+} from "../js/components.js";
 
 export function render(params = {}) {
   return `

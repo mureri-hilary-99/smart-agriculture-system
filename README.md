@@ -70,7 +70,7 @@ python app\ml\train_model.py
 The field console uses plain HTML, CSS and JavaScript — no build step or package install.
 
 ```cmd
-cd frontend
+cd frontend/public-v1
 python -m http.server 3000
 ```
 

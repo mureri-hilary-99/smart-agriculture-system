@@ -1,6 +1,6 @@
 // Shared view primitives. Flat, single-font, no decorative UI widgets.
 
-import { buildQuery } from "./public-v1/js/api.js";
+import { buildQuery } from "./api.js";
 
 export const LOW_CONFIDENCE_SENTINEL =
   "No reliable crop recommendation—collect more local soil and climate data";

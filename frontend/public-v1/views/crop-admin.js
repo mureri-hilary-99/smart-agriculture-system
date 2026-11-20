@@ -1,4 +1,4 @@
-import { api } from "../api.js";
+import { api } from "../js/api.js";
 import {
   card,
   display,
@@ -9,7 +9,7 @@ import {
   statusLine,
   textField,
   textareaField,
-} from "../components.js";
+} from "../js/components.js";
 
 const DEFAULT_RANGES = JSON.stringify(
   { N: [0, 120], P: [0, 80], K: [0, 120], ph: [5.5, 7.5], temperature: [18, 32], humidity: [40, 85], rainfall: [80, 220] },

@@ -8,7 +8,7 @@ import {
   pageIntro,
   statusLine,
   textField,
-} from "../../components.js";
+} from "../js/components.js";
 
 export function render(params = {}) {
   return `
