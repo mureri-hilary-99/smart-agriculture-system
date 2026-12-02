@@ -6,15 +6,39 @@
   <title>Sign in — Smart Agriculture</title>
   <meta name="description" content="Sign in to the smart agriculture dashboard.">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    /* Login page background image with a light green overlay at 50% opacity */
+    body {
+      min-height: 100vh;
+      background-image: url("assets/img/login-bg.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: #90ee90;
+      opacity: .5;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .page-head h1,
+    .page-head p { color: #fff; }
+
+    .section { width: 100%; }
+  </style>
   <script src="assets/js/config.js"></script>
   <script type="module" src="assets/js/app.js"></script>
 </head>
-<body data-page="auth">
-  <div id="site-header"></div>
 
   <main class="container">
     <header class="page-head" data-reveal>
-      <span class="page-tag">Endpoint 06 — POST /api/v1/auth/login</span>
+      <span class="page-tag"></span>
       <h1>Sign in</h1>
       <p>Access your farms, devices and saved recommendations.</p>
     </header>
@@ -37,12 +61,10 @@
           <button class="btn" id="login-submit" type="submit">Sign in</button>
           <a class="btn btn--quiet" href="register.html">Create an account</a>
         </div>
-        <p class="form-note">Failed sign-in returns 401. Validation problems return 422 with the affected field named in the error.</p>
       </form>
     </section>
   </main>
 
-  <div id="site-footer"></div>
   <script type="module" src="assets/js/pages/login.js"></script>
 </body>
 </html>
