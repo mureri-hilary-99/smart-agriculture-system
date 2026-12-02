@@ -3,7 +3,7 @@
 const STORAGE_KEY = "sa.api.config";
 
 const DEFAULTS = {
-  baseUrl: "http://localhost:8000",
+  baseUrl: "http://localhost:8001",
   token: "",
 };
 
