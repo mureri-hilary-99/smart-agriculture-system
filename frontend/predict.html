@@ -6,15 +6,26 @@
   <title>Crop prediction — Smart Agriculture</title>
   <meta name="description" content="Submit soil and climate readings to receive a ranked crop recommendation.">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    /* Background image with a lightgreen overlay at 0.5 opacity */
+    body {
+      background-image:
+        linear-gradient(rgba(144, 238, 144, 0.5), rgba(144, 238, 144, 0.5)),
+        url("assets/img/5e417f17df1f7278219b530ebab1c417.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+  </style>
   <script src="assets/js/config.js"></script>
   <script type="module" src="assets/js/app.js"></script>
 </head>
 <body data-page="predict">
-  <div id="site-header"></div>
+
 
   <main class="container">
     <header class="page-head" data-reveal>
-      <span class="page-tag">Endpoint 03 — POST /api/v1/predict</span>
+      
       <h1>Crop recommendation</h1>
       <p>Enter the seven inputs the model was trained on. The result is a ranked decision-support output, not a planting guarantee.</p>
     </header>
@@ -74,25 +85,25 @@
             <button class="btn btn--quiet" type="reset">Clear</button>
           </div>
           <p class="form-note">Soil moisture is not a model input in this version. It is recorded for display only; the classifier uses N, P, K, temperature, humidity, pH and rainfall.</p>
-        </form>
 
-        <div data-reveal data-delay="80">
+          <br>
+          <div data-reveal data-delay="80">
           <div class="card" style="margin-bottom:1.25rem">
             <span class="card-index">Result</span>
             <div id="predict-result">
               <p class="muted small">No prediction yet. Submit the form to see a recommendation.</p>
             </div>
           </div>
-          <details class="details">
-            <summary>Raw API response</summary>
-            <pre class="code-block" id="predict-raw">No response yet.</pre>
-          </details>
+          
+        </form>
+
+        
         </div>
       </div>
     </section>
   </main>
 
-  <div id="site-footer"></div>
+  
   <script type="module" src="assets/js/pages/predict.js"></script>
 </body>
 </html>
